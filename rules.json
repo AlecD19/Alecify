@@ -1,0 +1,318 @@
+{
+  "negative_filters": {
+    "artist_genres": [],
+    "track_tags": []
+  },
+  "playlists": {
+    "auto_tumbados_belicos": {
+      "name": "Auto: Tumbados, Banda & Bélicos",
+      "description": "🤠 Corridos tumbados, sad sierreño, bélicos y banda",
+      "rules": {
+        "any_of_artists": [
+          "peso pluma", "natanael cano", "junior h", "fuerza regida",
+          "tito double p", "gabito ballesteros", "oscar maydon",
+          "victor mendivil", "luis r conriquez", "carin leon",
+          "grupo frontera", "eslabon armado", "marca mp", "marca registrada",
+          "chino pacas", "xavi", "neton vega", "el padrinito toys",
+          "julion alvarez", "banda ms", "christian nodal", "alfredo olivas",
+          "eden munoz", "calibre 50", "ariel camacho", "los plebes del rancho",
+          "grupo firme", "la arrolladora", "gerardo ortiz", "cornelio vega",
+          "chalino sanchez", "valentin elizalde", "el komander", "dan garcia",
+          "joan sebastian", "trapzongo"
+        ],
+        "any_of_genres": [
+          "corridos tumbados", "sad sierreno", "musica mexicana",
+          "urbano mexicano", "sierreno", "corrido", "norteno",
+          "banda", "ranchera"
+        ],
+        "any_of_tags": [
+          "corridos tumbados", "corrido", "sierreno", "musica mexicana", "banda"
+        ],
+        "any_of_title_keywords": [
+          "corrido", "belico", "sierreno", "banda", "en vivo", "troca", "rancho", "compa"
+        ]
+      }
+    },
+    "auto_dolidas": {
+      "name": "Auto: Dolidas & Desamor",
+      "description": "💔 Sad sierreño, boleros, desamor y rolas pa' cortar venas",
+      "rules": {
+        "any_of_artists": [
+          "junior h", "kevin kaarl", "ed maverick", "jose jose",
+          "luis miguel", "juan gabriel", "mon laferte", "natalia lafourcade",
+          "joji", "bratty", "daniel, me estas matando", "los panchos",
+          "3am", "babi", "alex ponce", "camila", "alejandro sanz",
+          "jesse & joy", "lasso", "alec benjamin", "two feet",
+          "labrinth", "rosenfeld", "lua", "merida", "e-lhoy",
+          "joan sebastian", "ded light", "aitana", "jesp7tearz",
+          "anthres", "rio roma", "michele morrone", "billie eilish",
+          "marc anthony", "lana del rey", "eredaze", "francely abreuu",
+          "charlie usg", "maria jose", "ed sheeran", "halsey", "enrique iglesias"
+        ],
+        "any_of_genres": [
+          "sad sierreno", "bolero", "balada", "emo rap",
+          "sad rap", "sad lo-fi", "singer-songwriter"
+        ],
+        "any_of_tags": [
+          "sad", "heartbreak", "melancholic", "breakup", "bolero", "balada", "emo"
+        ],
+        "any_of_title_keywords": [
+          "triste", "llorar", "dolor", "duele", "olvidar", "olvido",
+          "adios", "error", "extrano", "falta", "roto",
+          "corazon", "mentira", "perdon",
+          "sad", "cry", "broken", "miss you", "lonely", "hurt", "tears",
+          "desamor", "recuerdo", "soledad", "lagrimas",
+          "amor", "love", "te quiero", "mi vida", "sin ti", "contigo",
+          "alma", "vacio", "frio", "cold", "goodbye", "never", "gone",
+          "leave", "lie", "pain", "lluvia", "rain", "bye"
+        ]
+      }
+    },
+    "auto_ego_narcisista": {
+      "name": "Auto: Ego & Modo Dios",
+      "description": "👑 Ego trip, villain arc, flex, trap pesado y phonk",
+      "rules": {
+        "any_of_artists": [
+          "eladio carrion", "anuel aa", "arcangel", "almighty",
+          "bryant myers", "noriel", "jon z", "kanye west",
+          "travis scott", "playboi carti", "21 savage", "metro boomin",
+          "future", "drake", "lil uzi vert", "kordhell", "ghostface playa",
+          "duki", "lit killah", "khea", "cartel de santa", "lil nas x",
+          "nengo flow", "la santa grifa", "post malone", "neoni",
+          "doja cat", "g-eazy", "flvckka", "i-dle"
+        ],
+        "any_of_genres": [
+          "phonk", "drift phonk", "gangsta rap", "drill",
+          "dark trap", "trap latino", "trap boricua"
+        ],
+        "any_of_tags": [
+          "aggressive", "confident", "swagger", "dark", "phonk", "gangsta", "ego"
+        ],
+        "any_of_title_keywords": [
+          "rey", "jefe", "boss", "dios", "god", "king", "crown", "corona",
+          "millon", "dinero", "money", "rich", "rico",
+          "top", "mejor", "best", "solo", "ego", "legend", "leyenda",
+          "diamante", "lujo", "flex", "villain", "unstoppable", "invicto",
+          "patron", "power", "poder", "cabron",
+          "fire", "fuego", "war", "guerra", "fight", "win", "champ",
+          "monster", "demon", "diablo", "mode", "modo", "gang",
+          "gold", "oro", "black", "negro", "bad", "killer", "legends"
+        ]
+      }
+    },
+    "auto_urbano_reggaeton": {
+      "name": "Auto: Urbano & Reggaetón",
+      "description": "🔥 Reggaetón, trap latino, trap argentino y urbano",
+      "rules": {
+        "any_of_artists": [
+          "bad bunny", "feid", "rauw alejandro", "myke towers", "darell",
+          "yan block", "alex rose", "karol g", "mora", "quevedo",
+          "j balvin", "ozuna", "daddy yankee", "don omar", "wisin",
+          "yandel", "maluma", "sech", "tainy", "alvaro diaz",
+          "de la rose", "omar courtz", "dei v", "cris mj", "floyymenor",
+          "eladio carrion", "anuel aa", "arcangel", "chencho corleone",
+          "plan b", "nicky jam", "farruko", "jhayco", "jhay cortez",
+          "paulo londra", "lit killah", "duki", "khea", "rels b",
+          "tiago pzk", "milo j", "manuel turizo", "maria becerra",
+          "nicki nicole", "guaynaa", "el bogueto", "daaz", "cartel de santa",
+          "micro tdh", "dimelow pro", "nanpa basico", "romeo santos",
+          "prince royce", "javo04", "nd kobi", "rsel", "angelboyxx",
+          "el burger", "ibarra", "alex luna", "d'huizar", "blanko",
+          "crazy point", "calle 13", "j alvarez", "alka produce",
+          "nengo flow", "swae lee", "jay oc", "defai", "la santa grifa",
+          "mc lovin xd", "elgranalexis", "anthres", "marc anthony",
+          "shakira", "matias juarez", "trapzongo", "bigoblin",
+          "kaphy", "enrique iglesias", "flvckka"
+        ],
+        "any_of_genres": [
+          "reggaeton", "urbano latino", "latin hip hop",
+          "trap latino", "dembow", "trap boricua", "reggaeton chileno"
+        ],
+        "any_of_tags": [
+          "reggaeton", "urbano", "latin trap", "dembow"
+        ],
+        "any_of_title_keywords": [
+          "remix", "perreo", "dembow", "bellaqueo", "bzrp", "session",
+          "sessions", "freestyle", "flow", "party", "fiesta", "club",
+          "caliente", "bebe", "mami", "papi", "bandida", "soltera"
+        ]
+      }
+    },
+    "auto_pop_hits": {
+      "name": "Auto: Pop & Hits",
+      "description": "✨ Pop internacional, latin pop y k-pop",
+      "rules": {
+        "any_of_artists": [
+          "the weeknd", "sebastian yatra", "blackpink", "bts",
+          "coldplay", "taylor swift", "bruno mars", "charlie puth",
+          "selena gomez", "camila cabello", "camilo", "shawn mendes",
+          "pitbull", "alejandro sanz", "camila", "jesse & joy",
+          "lasso", "alec benjamin", "bazzi", "cray dalton", "kaden",
+          "naurange", "julieta venegas", "swae lee", "the 1975",
+          "aitana", "twin", "nikki idol", "post malone", "rio roma",
+          "one direction", "neoni", "adam levine", "michele morrone",
+          "billie eilish", "harry styles", "lana del rey", "jason derulo",
+          "foster the people", "francely abreuu", "doja cat", "charlie usg",
+          "melanie martinez", "shakira", "maria jose", "john newman",
+          "onerepublic", "jvke", "ed sheeran", "halsey", "barmuda",
+          "enrique iglesias", "i-dle", "iu", "chung ha", "sunmi"
+        ],
+        "any_of_genres": [
+          "pop", "latin pop", "k-pop", "dance pop", "electropop"
+        ],
+        "any_of_tags": [
+          "pop", "latin pop", "k-pop"
+        ],
+        "any_of_title_keywords": [
+          "dance", "kiss", "beso", "heart", "star", "estrella",
+          "light", "luz", "dream", "sueno", "summer", "verano",
+          "feeling", "young", "world", "mundo", "magic", "baby"
+        ]
+      }
+    },
+    "auto_rock_alternativo": {
+      "name": "Auto: Rock & Alternativo",
+      "description": "🎸 Rock, alternativo, indie rock, post-punk y grunge",
+      "rules": {
+        "any_of_artists": [
+          "foo fighters", "maneskin", "arctic monkeys",
+          "nirvana", "linkin park", "red hot chili peppers", "green day",
+          "queen", "ac/dc", "metallica", "system of a down", "slipknot",
+          "soda stereo", "caifanes", "enjambre", "zoe",
+          "cafe tacvba", "molotov", "pxndx", "division minuscula",
+          "the strokes", "gorillaz", "radiohead", "muse", "queens of the stone age",
+          "imagine dragons", "leon larregui", "twenty one pilots",
+          "hombres g", "los enanitos verdes", "mana", "mago de oz",
+          "aerosmith", "calle 13", "rayos laser", "fall out boy",
+          "the 1975", "mother mother", "rupatrupa", "jarabe de palo",
+          "foster the people", "onerepublic", "three days grace",
+          "guns n' roses", "los abuelos de la nada", "yeah yeah yeahs", "sipper"
+        ],
+        "any_of_genres": [
+          "rock", "alternative", "indie rock", "modern rock",
+          "post-punk", "grunge", "hard rock", "rock en espanol", "pop punk"
+        ],
+        "any_of_tags": [
+          "rock", "alternative", "indie rock", "post-punk", "grunge"
+        ],
+        "any_of_title_keywords": [
+          "rock", "punk", "metal", "roll", "dead", "death", "muerte",
+          "blood", "sangre", "ghost", "fantasma", "shadow", "sombra",
+          "scream", "grito", "riot", "rebel"
+        ]
+      }
+    },
+    "auto_chill_noche": {
+      "name": "Auto: Chill, Indie & Noche",
+      "description": "🌙 Dream pop, indie pop, lo-fi y ambient",
+      "rules": {
+        "any_of_artists": [
+          "the marias", "cuco", "clairo", "mac demarco",
+          "men i trust", "kali uchis", "omar apollo", "humbe",
+          "latin mafia", "nsqk", "alonso", "sen senra", "danny ocean",
+          "tame impala", "cigarettes after sex", "beach house", "the neighbourhood",
+          "the weeknd", "rels b", "milo j", "leon larregui", "two feet",
+          "labrinth", "sub urban", "bazzi", "coldplay", "ritorukai", "tesla da cherry",
+          "naurange", "julieta venegas", "mondlicht", "swae lee", "rayos laser",
+          "defai", "ded light", "the 1975", "jesp7tearz", "jelmer",
+          "twin", "mother mother", "rupatrupa", "nikki idol", "post malone",
+          "michele morrone", "billie eilish", "harry styles", "jarabe de palo",
+          "lana del rey", "eredaze", "foster the people", "francely abreuu",
+          "melanie martinez", "jvke", "josean log", "halsey", "sipper",
+          "barmuda", "iu", "sunmi"
+        ],
+        "any_of_genres": [
+          "dream pop", "indie pop", "bedroom pop", "chill",
+          "ambient", "downtempo", "lo-fi", "latin alternative"
+        ],
+        "any_of_tags": [
+          "chill", "dream pop", "ambient", "lofi", "lo-fi", "indie pop"
+        ],
+        "any_of_title_keywords": [
+          "chill", "lofi", "lo-fi", "slowed", "reverb", "acoustic", "acustico",
+          "night", "noche", "madrugada", "midnight", "sunset", "atardecer",
+          "ocean", "mar", "blue", "azul", "soft", "sweet", "dulce",
+          "coffee", "cafe", "sleep", "dormir", "volar", "fly", "luna", "moon", "cielo", "sky"
+        ]
+      }
+    },
+    "auto_gym_energia": {
+      "name": "Auto: Gym & Energía",
+      "description": "🏋️ Electrónica, rap épico, gaming, hip hop y metal para entrenar",
+      "rules": {
+        "any_of_artists": [
+          "calvin harris", "david guetta", "martin garrix", "skrillex",
+          "tiesto", "avicii", "swedish house mafia", "marshmello",
+          "daft punk", "deadmau5", "bizarrap", "eminem", "50 cent",
+          "kendrick lamar", "travis scott", "kanye west", "metallica",
+          "system of a down", "rammstein", "linkin park",
+          "piter-g", "zarcort", "cyclo", "kronno zomber", "itowngameplay",
+          "league of legends", "neffex", "wwe", "dj snake", "pitbull",
+          "imagine dragons", "duki", "lit killah", "paulo londra", "cartel de santa",
+          "mondlicht", "fall out boy", "la santa grifa", "jelmer",
+          "neoni", "jason derulo", "katsu energy", "biometrix",
+          "g-eazy", "john newman", "three days grace", "guns n' roses", "chung ha"
+        ],
+        "any_of_genres": [
+          "electronic", "edm", "house", "electro house", "techno",
+          "hip hop", "trap", "metal", "hard rock", "punk", "workout"
+        ],
+        "any_of_tags": [
+          "electronic", "house", "techno", "hip hop", "trap", "metal", "workout"
+        ],
+        "any_of_title_keywords": [
+          "phonk", "hardstyle", "bass", "boosted", "gym", "beast",
+          "run", "correr", "energy", "energia", "electro", "house",
+          "techno", "rave", "rise", "warrior", "guerrero"
+        ]
+      }
+    }
+  },
+  "mood_dj": {
+    "gym_morning": {
+      "playlist_name": "Alec: Modo Gym",
+      "description": "🏋️ Entrenamiento: tumbados, electrónica, rap épico, rock pesado y trap",
+      "source_rules": {
+        "top_tracks_limit": 50,
+        "time_range": "short_term",
+        "seed_artists": [
+          "peso pluma", "natanael cano", "fuerza regida", "tito double p",
+          "gabito ballesteros", "luis r conriquez", "julion alvarez",
+          "calvin harris", "david guetta", "skrillex", "martin garrix",
+          "dj snake", "bizarrap", "foo fighters", "linkin park",
+          "metallica", "system of a down", "imagine dragons",
+          "travis scott", "kanye west", "eladio carrion", "anuel aa",
+          "duki", "lit killah", "paulo londra", "cartel de santa",
+          "neffex", "league of legends", "wwe", "zarcort", "piter-g",
+          "three days grace", "guns n' roses", "fall out boy",
+          "la santa grifa", "biometrix", "katsu energy", "g-eazy"
+        ],
+        "seed_genres": [
+          "corridos tumbados", "musica mexicana", "rock",
+          "electronic", "house", "hip hop", "trap", "metal"
+        ]
+      }
+    },
+    "code_night": {
+      "playlist_name": "Alec: Modo Código / Madrugada",
+      "description": "🌙 Madrugada de código: dream pop, indie, lo-fi, ambient y bolero",
+      "source_rules": {
+        "top_tracks_limit": 50,
+        "time_range": "medium_term",
+        "seed_artists": [
+          "the marias", "cuco", "clairo", "mac demarco",
+          "men i trust", "kali uchis", "latin mafia", "nsqk",
+          "tame impala", "cigarettes after sex", "joji", "kevin kaarl",
+          "luis miguel", "jose jose", "the weeknd", "rels b",
+          "milo j", "leon larregui", "two feet", "labrinth", "coldplay",
+          "lana del rey", "billie eilish", "josean log", "rupatrupa",
+          "the 1975", "foster the people", "iu", "sunmi"
+        ],
+        "seed_tags": [
+          "dream pop", "indie pop", "chill", "instrumental",
+          "ambient", "lo-fi", "downtempo", "bolero"
+        ]
+      }
+    }
+  }
+}

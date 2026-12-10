@@ -1,0 +1,14 @@
+# Credenciales y tokens OAuth (CRÍTICO)
+.env
+.cache*
+.spotify_cache*
+data/
+*.db
+*.sqlite3
+
+# Entornos y caché de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store

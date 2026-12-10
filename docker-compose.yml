@@ -1,0 +1,21 @@
+services:
+  alecify:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: alecify
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - TZ=${TZ:-America/Mexico_City}
+    volumes:
+      - ./data:/app/data
+      - ./rules.json:/app/rules.json:ro
+    ports:
+      - "8090:8090"
+    networks:
+      - laboratoriodb_default
+
+networks:
+  laboratoriodb_default:
+    external: true
