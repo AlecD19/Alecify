@@ -24,3 +24,12 @@ Bot dockerizado en Python que organiza automáticamente tu biblioteca de **Me Gu
    ```bash
    git clone [https://github.com/TU_USUARIO/alecify.git](https://github.com/AlecD19/alecify.git)
    cd alecify
+
+   Crea tu archivo .env a partir de .env.example con tus credenciales de Spotify for Developers:
+
+Bash
+cp .env.example .env
+Levanta el contenedor en segundo plano:
+
+Bash
+docker compose up -d --build
